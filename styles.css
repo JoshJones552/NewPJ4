@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+:root{font-family:'DM Sans',sans-serif;color:#eaf2ef;background:#102b37;--panel:#173b46;--panel2:#1d4650;--gold:#d6b66c;--muted:#a9c0bd;--line:#31545b;--accent:#d6b66c}
+:root[data-theme="dark"]{filter:brightness(.82)}
+:root[data-theme="forest"]{--panel:#203f35;--panel2:#2c5142;--accent:#b5c98c}
+:root[data-theme="candy"]{--panel:#4b2d3d;--panel2:#613b4e;--accent:#f0b4c7}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:radial-gradient(circle at 85% 5%,#28515a 0,transparent 28%),#102b37;color:#eaf2ef;line-height:1.55}button,select,input{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}.topbar{height:auto;min-height:76px;padding:16px max(5vw,24px);display:flex;align-items:center;gap:28px;border-bottom:1px solid var(--line);background:#0d242e;position:sticky;top:0;z-index:5}.brand{color:#f4ead3;text-decoration:none;font-family:'Playfair Display',serif;font-size:19px;letter-spacing:.08em}.brand small{display:block;font:10px 'DM Mono',monospace;color:var(--muted);letter-spacing:.12em}nav{margin-left:auto;display:flex;gap:22px}nav a{color:var(--muted);text-decoration:none;font-size:13px}.icon-button{background:transparent;color:var(--gold);border:1px solid var(--line);border-radius:50%;width:38px;height:38px}.hero,.game-section,.analysis-section,.scores-section,.about-section{max-width:1180px;margin:auto;padding:76px 28px}.hero{display:grid;grid-template-columns:1.2fr .8fr;align-items:center;min-height:430px}.eyebrow,.overline{font:11px 'DM Mono',monospace;letter-spacing:.13em;color:var(--gold)}h1,h2,h3{font-family:'Playfair Display',serif;line-height:1.12}h1{font-size:clamp(48px,7vw,78px);margin:18px 0}h1 em{color:var(--gold);font-weight:500}.lede{font-size:17px;max-width:600px;color:#c3d2ce}.hero-art{min-height:280px;display:grid;place-items:center;position:relative}.tree{font-size:110px;filter:drop-shadow(0 15px 25px #0006)}.orbit{position:absolute;color:var(--gold);font-size:34px}.orbit.a{top:25%;left:22%}.orbit.b{top:18%;right:22%}.orbit.c{bottom:22%;right:25%}.hero-tag{position:absolute;bottom:12%;font:11px 'DM Mono',monospace;color:var(--muted);letter-spacing:.14em}.primary-button,.secondary-button{border-radius:8px;padding:12px 17px;border:1px solid var(--accent);font-weight:700}.primary-button{background:var(--gold);color:#172f34}.secondary-button{background:transparent;color:#eaf2ef;border-color:var(--line)}.primary-button:hover,.secondary-button:hover{transform:translateY(-1px);filter:brightness(1.08)}.hero-note,.live-message,.size-note{font-size:13px;color:var(--muted)}.hero-note{margin-top:24px}.status-dot{display:inline-block;width:8px;height:8px;border-radius:50%;background:#9cc58e;margin-right:8px}.section-heading{display:flex;justify-content:space-between;align-items:end;gap:30px;margin-bottom:28px}.section-heading h2{font-size:38px;margin:8px 0}.section-heading>p{max-width:440px;color:var(--muted);font-size:14px}.game-layout{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(270px,.8fr);gap:20px}.board-card,.side-panel,.algo-card,.score-card,.lower-panels>div{background:var(--panel);border:1px solid var(--line);border-radius:15px;padding:24px}.board-top,.settings-row,.board-controls,.analysis-actions{display:flex;align-items:center;gap:12px;flex-wrap:wrap}.board-top{justify-content:space-between;margin-bottom:18px}.board-top strong{display:block;margin-top:5px}.difficulty-pill{border:1px solid var(--line);border-radius:30px;padding:6px 12px;color:var(--gold);font-size:12px}.setting{display:grid;gap:5px}.setting label,.name-label{font-size:12px;color:var(--muted)}select,input{background:#0e2932;color:#eaf2ef;border:1px solid var(--line);border-radius:7px;padding:9px 11px}.board{display:grid;gap:8px;max-width:560px;margin:22px auto;padding:12px;background:#0d2831;border:1px solid var(--line);border-radius:12px}.puzzle-tile{aspect-ratio:1;border:1px solid #6b8582;border-radius:8px;background:linear-gradient(145deg,#e7d8b5,#c8b27e);color:#203b3e;font-size:clamp(14px,3vw,28px);font-weight:700;box-shadow:inset 0 1px #fff8,0 3px 5px #0003}.puzzle-tile.empty{background:#102b37;border:1px dashed #47646a;box-shadow:none}.puzzle-tile.hinted{outline:3px solid #f4e49a}.board-controls{margin-top:16px}.side-panel{display:flex;flex-direction:column;gap:22px}.theme-list{display:grid;gap:8px;margin-top:12px}.theme-option{display:flex;align-items:center;gap:12px;width:100%;text-align:left;background:transparent;border:1px solid var(--line);border-radius:8px;color:inherit;padding:10px}.theme-option.active{border-color:var(--gold);background:#ffffff0a}.theme-option small{display:block;color:var(--muted)}.theme-icon{font-size:23px}.check{margin-left:auto;color:var(--gold)}.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.stat{background:var(--panel2);padding:15px;border-radius:9px}.stat strong{display:block;font:25px 'DM Mono',monospace;margin-top:6px}.panel-block p{color:var(--muted);font-size:13px}.progress-track{height:7px;background:#0d2831;border-radius:9px;margin-top:10px;overflow:hidden}.progress-track span{display:block;height:100%;width:0;background:var(--gold)}.analysis-section{border-top:1px solid var(--line)}.analysis-actions{margin:20px 0}.algorithm-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}.algo-card h3{font-size:22px}.algo-card p{font-size:13px;color:var(--muted)}.algo-result{min-height:90px;margin-top:14px;padding:12px;background:#102b37;border-radius:8px;font-size:12px;color:var(--muted)}.algo-result strong{display:inline-block;margin-bottom:5px}.result-status{color:var(--gold)}.result-status.solved{color:#a8d5a0}.result-status.cutoff{color:#f0c477}.result-status.exhausted{color:#e3a5a5}.lower-panels{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:35px}.gift-count{font:38px 'DM Mono',monospace;color:var(--gold)}.hint-row{color:var(--muted);font-size:13px;margin:12px 0}.scores-section{border-top:1px solid var(--line)}.notice{font-size:13px;color:var(--muted);margin:14px 0}.score-header,.score-list li{display:grid;grid-template-columns:1.3fr 1fr .7fr .7fr;gap:10px;padding:12px;border-bottom:1px solid var(--line);font-size:13px}.score-header{font:10px 'DM Mono',monospace;color:var(--gold)}.score-list{padding:0;margin:0;list-style:none}.score-list li{display:block;color:#dce8e4}.empty-row{color:var(--muted)!important}.about-section{border-top:1px solid var(--line)}.how-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.how-grid article{background:var(--panel);padding:20px;border-radius:12px}.how-grid article>span{color:var(--gold);font:13px 'DM Mono',monospace}.how-grid p{color:var(--muted);font-size:13px}footer{padding:25px 5vw;display:flex;justify-content:space-between;gap:20px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}dialog{background:var(--panel);color:#eaf2ef;border:1px solid var(--gold);border-radius:14px;max-width:440px;width:calc(100% - 30px)}dialog::backdrop{background:#000a}.dialog-content{padding:25px}.dialog-star{font-size:32px;color:var(--gold)}.dialog-actions{display:flex;gap:10px;margin-top:15px}.name-label{display:block;margin:15px 0 5px}#playerName{width:100%}
+@media(max-width:800px){.topbar{flex-wrap:wrap}nav{order:3;width:100%;justify-content:space-between;margin:0}.hero{grid-template-columns:1fr;padding-top:48px}.hero-art{min-height:180px}.game-layout{grid-template-columns:1fr}.algorithm-grid{grid-template-columns:1fr}.section-heading{display:block}.lower-panels,.how-grid{grid-template-columns:1fr}.hero,.game-section,.analysis-section,.scores-section,.about-section{padding:48px 18px}.board-card,.side-panel{padding:17px}}@media(max-width:450px){.brand{font-size:16px}.board{gap:4px;padding:6px}.puzzle-tile{border-radius:5px}.board-controls button{flex:1 1 42%}footer{display:block}footer span{display:block;margin:5px 0}}
+
+/* Personal color pass: warm paper, blue panels, and a small orange accent. */
+:root{
+  font-family:Arial, Helvetica, sans-serif;
+  color:#243447;
+  background:#f4f0e7;
+  --panel:#fffdf8;
+  --panel2:#e7eef4;
+  --accent:#d97736;
+  --gold:#d97736;
+  --muted:#667789;
+  --line:#cbd5df;
+}
+body{
+  background:#f4f0e7;
+  color:#243447;
+}
+.topbar{
+  background:#243b53;
+  border-bottom:3px solid #d97736;
+}
+.brand{font-family:Georgia,serif;color:#fff7e9;letter-spacing:.04em}
+.brand small{font-family:Arial,Helvetica,sans-serif;color:#c8d5e2}
+nav a{color:#e0e9f1}
+nav a:hover{color:#ffbd83}
+.icon-button{color:#ffbd83;border-color:#71869a}
+.hero,.game-section,.analysis-section,.scores-section,.about-section{scroll-margin-top:88px}
+h1,h2,h3{font-family:Georgia,'Times New Roman',serif;color:#243b53}
+h1 em{color:#d97736}
+.eyebrow,.overline{color:#b85e27}
+.lede{color:#526477}
+.hero-note,.live-message,.size-note,.notice{color:#667789}
+.status-dot{background:#4c956c}
+.primary-button{
+  background:#d97736;
+  border-color:#c5682e;
+  color:#fff;
+  box-shadow:0 2px 0 #9f4d20;
+}
+.primary-button:hover{filter:brightness(1.04);transform:translateY(-1px)}
+.secondary-button{
+  background:#edf2f6;
+  color:#29445e;
+  border-color:#b8c7d5;
+}
+.secondary-button:hover{background:#e0e9f1;border-color:#8ea5b9}
+.board-card,.side-panel,.algo-card,.score-card,.lower-panels>div,.how-grid article{
+  background:var(--panel);
+  border:1px solid var(--line);
+  border-radius:10px;
+  box-shadow:0 3px 10px #243b530d;
+}
+.board-card,.side-panel,.algo-card,.score-card,.lower-panels>div{padding:22px}
+.difficulty-pill{color:#b85e27;border-color:#e3b28e;background:#fff7ef}
+select,input{background:#fff;color:#243447;border-color:#bdcbd7}
+.board{background:#dfe8ef;border:2px solid #bdcbd7;border-radius:9px}
+.puzzle-tile{
+  background:#f6bd83;
+  border:1px solid #c77a42;
+  color:#293f55;
+  border-radius:6px;
+  box-shadow:inset 0 1px #fff9,0 2px 2px #243b5320;
+}
+.puzzle-tile.empty{background:#cbd8e2;border:1px dashed #8299ad}
+.puzzle-tile.hinted{outline:3px solid #4c956c}
+.theme-option{color:#29445e;border-color:#d1dbe4}
+.theme-option.active{border-color:#d97736;background:#fff3e8}
+.theme-option small{color:#667789}
+.check{color:#b85e27}
+.stat{background:#e7eef4;border:1px solid #d1dbe4}
+.stat strong{color:#243b53}
+.progress-track{background:#e0e7ed}
+.progress-track span{background:#d97736}
+.algo-result{background:#edf2f6;color:#53677b;border:1px solid #d6e0e8}
+.result-status{color:#b85e27}
+.result-status.solved{color:#367a56}
+.result-status.cutoff{color:#a5681d}
+.result-status.exhausted{color:#a34e4e}
+.gift-count{color:#d97736}
+.score-header{color:#b85e27}
+.score-list li{color:#344b61}
+.empty-row{color:#667789!important}
+.how-grid article>span{color:#d97736}
+.how-grid p{color:#667789}
+footer{background:#243b53;color:#d5e0e9;border-top:3px solid #d97736}
+dialog{background:#fffdf8;color:#243447;border:2px solid #d97736}
+dialog::backdrop{background:#172b3d99}
+.dialog-star{color:#d97736}
+.name-label{color:#526477}
+:root[data-theme="forest"]{
+  --panel:#fbfcf7;--panel2:#e6eee4;--accent:#547c55;--gold:#547c55;--muted:#657568;--line:#cbd8c8;
+}
+:root[data-theme="forest"] body{background:#eef2e9}
+:root[data-theme="forest"] .topbar,:root[data-theme="forest"] footer{background:#304b3b}
+:root[data-theme="forest"] .puzzle-tile{background:#b8d0a8;border-color:#77946c;color:#263d2d}
+:root[data-theme="forest"] .primary-button{background:#547c55;border-color:#456b47;box-shadow:0 2px 0 #355439}
+:root[data-theme="forest"] .eyebrow,:root[data-theme="forest"] .overline,:root[data-theme="forest"] .gift-count{color:#547c55}
+:root[data-theme="forest"] .progress-track span{background:#547c55}
+:root[data-theme="candy"]{
+  --panel:#fffafd;--panel2:#f6e7ee;--accent:#c35d83;--gold:#c35d83;--muted:#806b78;--line:#e4cbd7;
+}
+:root[data-theme="candy"] body{background:#f8eff3}
+:root[data-theme="candy"] .topbar,:root[data-theme="candy"] footer{background:#56384b}
+:root[data-theme="candy"] .puzzle-tile{background:#f2bfd0;border-color:#c77d9a;color:#513447}
+:root[data-theme="candy"] .primary-button{background:#c35d83;border-color:#a94b70;box-shadow:0 2px 0 #8f3c5d}
+:root[data-theme="candy"] .eyebrow,:root[data-theme="candy"] .overline,:root[data-theme="candy"] .gift-count{color:#b34e76}
+:root[data-theme="candy"] .progress-track span{background:#c35d83}
+:root[data-theme="dark"]{
+  color:#e8edf2;background:#172635;--panel:#22384b;--panel2:#2c465c;--accent:#f0a35e;--gold:#f0a35e;--muted:#b5c4d0;--line:#425b70;
+}
+:root[data-theme="dark"] body{background:#172635;color:#e8edf2}
+:root[data-theme="dark"] .topbar,:root[data-theme="dark"] footer{background:#101d2a}
+:root[data-theme="dark"] h1,:root[data-theme="dark"] h2,:root[data-theme="dark"] h3{color:#edf2f6}
+:root[data-theme="dark"] .lede,:root[data-theme="dark"] .score-list li{color:#c4d0da}
+:root[data-theme="dark"] .board-card,:root[data-theme="dark"] .side-panel,:root[data-theme="dark"] .algo-card,:root[data-theme="dark"] .score-card,:root[data-theme="dark"] .lower-panels>div,:root[data-theme="dark"] .how-grid article{background:var(--panel)}
+:root[data-theme="dark"] select,:root[data-theme="dark"] input{background:#172b3c;color:#edf2f6;border-color:#50697e}
+:root[data-theme="dark"] .board{background:#172b3c}
+:root[data-theme="dark"] .puzzle-tile{background:#f0bd8d;color:#26394a}
+:root[data-theme="dark"] .puzzle-tile.empty{background:#263d50;border-color:#60778a}
+:root[data-theme="dark"] .secondary-button{background:#2c465c;color:#edf2f6;border-color:#587087}
+:root[data-theme="dark"] .stat,:root[data-theme="dark"] .algo-result{background:#172b3c;color:#c4d0da}
+:root[data-theme="dark"] .theme-option{color:#edf2f6}
+:root[data-theme="dark"] .theme-option.active{background:#3d3a37}
+:root[data-theme="dark"] .progress-track{background:#172b3c}
+:root[data-theme="dark"] dialog{background:#22384b;color:#edf2f6}
+@media(max-width:800px){.board-card,.side-panel,.algo-card,.score-card,.lower-panels>div{padding:17px}}
